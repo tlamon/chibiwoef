@@ -344,7 +344,6 @@ const breedPriceRows = [
   { breed: "Lhasa apso", coat: "Langhaar/Bevedering", price: "€ 70" },
   { breed: "Maltezer", coat: "Langhaar/Bevedering", price: "€ 65" },
   { breed: "Maltipoo", coat: "Krul/fleece", price: "€ 80" },
-  { breed: "Mini Maltezer", coat: "Langhaar/Bevedering", price: "€ 50" },
   { breed: "Mechelse herder", coat: "Korthaar/glad", price: "€ 60" },
   {
     breed: "Mini Australische herder / Miniature Amerikaanse herder",
