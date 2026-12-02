@@ -24,9 +24,49 @@ import NotFound from "./pages/NotFound";
 import Privacy from "./pages/Privacy";
 
 const GA_ID = "G-RCSNBD9NJN";
+const META_PIXEL_ID = "2381406809270700";
 
 function initGA() {
   ReactGA.initialize(GA_ID);
+}
+
+function initMetaPixel() {
+  if (typeof window === "undefined") return;
+  if (!META_PIXEL_ID) return;
+
+  if (window.fbq) {
+    return;
+  }
+
+  const fbq = function (...args) {
+    if (fbq.callMethod) {
+      fbq.callMethod.apply(fbq, args);
+    } else {
+      fbq.queue.push(args);
+    }
+  };
+
+  fbq.push = fbq;
+  fbq.loaded = true;
+  fbq.version = "2.0";
+  fbq.queue = [];
+
+  window.fbq = fbq;
+  window._fbq = fbq;
+
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = "https://connect.facebook.net/en_US/fbevents.js";
+  const firstScript = document.getElementsByTagName("script")[0];
+  firstScript.parentNode.insertBefore(script, firstScript);
+
+  window.fbq("init", META_PIXEL_ID);
+}
+
+function trackMetaPageView() {
+  if (typeof window !== "undefined" && window.fbq) {
+    window.fbq("track", "PageView");
+  }
 }
 
 function ScrollToTop() {
@@ -42,6 +82,7 @@ function ScrollToTop() {
     }
     if (getCookieConsentValue("chibiwoef_cookie_consent") === "true") {
       ReactGA.send({ hitType: "pageview", page: pathname });
+      trackMetaPageView();
     }
   }, [pathname, hash]);
   return null;
@@ -51,6 +92,7 @@ export default function App() {
   useEffect(() => {
     if (getCookieConsentValue("chibiwoef_cookie_consent") === "true") {
       initGA();
+      initMetaPixel();
     }
   }, []);
 
@@ -103,10 +145,12 @@ export default function App() {
           enableDeclineButton
           onAccept={() => {
             initGA();
+            initMetaPixel();
             ReactGA.send({
               hitType: "pageview",
               page: window.location.pathname,
             });
+            trackMetaPageView();
           }}
           style={{
             background: "var(--teal-dark)",
