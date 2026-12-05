@@ -386,6 +386,7 @@ const breedPriceRows = [
     price: "€ 120",
   },
   { breed: "Pomeranian / dwergkees", coat: "Dubbele vacht", price: "€ 60" },
+  { breed: "Pomsky", coat: "Dubbele vacht", price: "€ 70" },
   { breed: "Powderpuff", coat: "Langhaar/Bevedering", price: "€ 55" },
   { breed: "Saluki", coat: "Korthaar/glad", price: "€ 60" },
   { breed: "Samojeed", coat: "Dubbele vacht", price: "€ 90" },
