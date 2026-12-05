@@ -62,7 +62,7 @@ const treatments = [
   {
     name: "Puppy gewenning – Deel 2: Wasje & Drogen (+/- 60 min)",
     page: "/diensten/puppy-gewenning",
-    price: "€ 35 - € 50",
+    price: "€ 35 - € 60",
   },
   {
     name: "Puppy gewenning – Deel 3: Eerste trimbeurt",
