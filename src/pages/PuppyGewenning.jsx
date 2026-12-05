@@ -24,8 +24,16 @@ export default function PuppyGewenning() {
                 <div className="polaroid">
                   <img src={photoImg} alt="" loading="lazy" decoding="async" />
                 </div>
-                <div className="polaroid" style={{ marginTop: "32px", transform: "rotate(1.5deg)" }}>
-                  <img src={photoImg2} alt="Puppy" loading="lazy" decoding="async" />
+                <div
+                  className="polaroid"
+                  style={{ marginTop: "32px", transform: "rotate(1.5deg)" }}
+                >
+                  <img
+                    src={photoImg2}
+                    alt="Puppy"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </div>
               </div>
             )}
@@ -78,7 +86,7 @@ export default function PuppyGewenning() {
                   <strong>Wanneer:</strong> Ongeveer 3 à 4 weken na Stap 1
                 </li>
                 <li>
-                  <strong>Prijs:</strong> € 35 – € 50 · <strong>Duur:</strong> ±
+                  <strong>Prijs:</strong> € 35 – € 60 · <strong>Duur:</strong> ±
                   60 min
                 </li>
                 <li>
