@@ -1456,6 +1456,11 @@ h4 {
   line-height: 1.7;
   margin: 0;
 }
+@media (max-width: 430px) {
+  .box-white {
+    padding: 10px;
+  }
+}
 
 .pricing-bone {
   background: var(--ocre);
