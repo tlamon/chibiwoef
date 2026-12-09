@@ -683,7 +683,8 @@ export default function Tarieven() {
                                 color: "var(--muted)",
                               }}
                             >
-                              (prijsindicatie)
+                              (prijsindicatie - vanaf prijs - op basis van een
+                              goed verzorgde vacht)
                             </small>
                             <small
                               className="treatment-row__desc"
@@ -888,7 +889,7 @@ export default function Tarieven() {
                         },
                         {
                           type: "Langhaar",
-                          note: "± 30–45 min · Maine Coon, Ragdoll, Pers, Noorse boskat…",
+                          note: "± 45–60 min · Maine Coon, Ragdoll, Pers, Noorse boskat…",
                           price: "€ 50",
                         },
                         {
