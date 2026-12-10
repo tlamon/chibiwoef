@@ -25,7 +25,7 @@ const treatments = [
   },
   // {
   //   name: "Pawdicure",
-  //   price: "€ 10",
+  //   price: "€ 5",
   // },
   {
     name: "Oren reinigen en/of plukken",
@@ -55,6 +55,10 @@ const treatments = [
     price: "€ 15",
   },
   {
+    name: "Bij extreme klitten",
+    price: "+ € 10/15min",
+  },
+  {
     name: "Puppy gewenning – Deel 1: Meet & Greet (15-20 min)",
     page: "/diensten/puppy-gewenning",
     price: "€ 15",
@@ -81,44 +85,52 @@ const pricingRows = [
     l: "€ 60",
   },
   {
-    coatType: "Dubbele vacht",
-    note: "Ontwollen & naturel model, wassen & drogen, nagels knippen en oren reinigen",
+    coatType: "Dubbele vacht standaard",
+    note: "Lichte tot middelzware onderwol, ontwollen & naturel model, wassen & drogen, nagels knippen en oren reinigen",
     xs: "€ 55",
     s: "€ 60",
     m: "€ 65",
-    l: "€ 75",
+    l: "€ 80",
+  },
+  {
+    coatType: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    note: "Dichte of volumineuze onderwol met extra ontwol- en droogwerk (bv. Pomeriaan, Husky, Samojeed)",
+    xs: "€ 60",
+    s: "€ 65",
+    m: "€ 75",
+    l: "€ 85",
   },
   {
     coatType: "Langhaar / bevedering",
     note: "Ontwollen, was-, droog- & knipwerk, nagels knippen en oren reinigen",
     xs: "€ 60",
     s: "€ 65",
-    m: "€ 70",
-    l: "€ 75",
+    m: "€ 75",
+    l: "€ 85",
   },
   {
     coatType: "Krul/fleece (tot 2 cm)",
     note: "Ontwollen, was-, droog- & knipwerk, nagels knippen en oren reinigen, volledige snit (kort)",
     xs: "€ 70",
     s: "€ 75",
-    m: "€ 85",
-    l: "€ 100",
+    m: "€ 90",
+    l: "€ 105",
   },
   {
     coatType: "Krul/fleece (langer dan 2 cm)",
     note: "Ontwollen, wassen, drogen & modelknippen, nagels knippen en oren reinigen",
     xs: "€ 85",
     s: "€ 95",
-    m: "€ 105",
-    l: "€ 120",
+    m: "€ 110",
+    l: "€ 130",
   },
   {
     coatType: "Ruwharig (plukken)",
     note: "Ambachtelijk handmatig plukwerk, wassen & drogen, nagels knippen en oren reinigen. Arbeidsintensieve rassen (Airedale, Kerry Blue, Ierse terrier…): € 90 – € 130",
     xs: "€ 65",
-    s: "€ 70",
-    m: "€ 80",
-    l: "€ 90",
+    s: "€ 75",
+    m: "€ 90",
+    l: "€ 105",
   },
 ];
 
@@ -156,12 +168,12 @@ const breedPriceRows = [
   },
   {
     breed: "Australische herder / Aussie",
-    coat: "Dubbele vacht",
+    coat: "Dubbele vacht standaard",
     price: "€ 75",
   },
   {
     breed: "Australische herder mini / Miniature Amerikaanse herder",
-    coat: "Dubbele vacht",
+    coat: "Dubbele vacht standaard",
     price: "€ 65",
   },
   { breed: "Australische terrier", coat: "Ruwharig", price: "€ 60" },
@@ -174,7 +186,11 @@ const breedPriceRows = [
   { breed: "Belgische Griffon", coat: "Ruwharig", price: "€ 70" },
   { breed: "Bichon frise", coat: "Krul/fleece", price: "€ 70" },
   { breed: "Boemer", coat: "Korthaar/glad", price: "€ 55" },
-  { breed: "Border collie", coat: "Dubbele vacht", price: "€ 65" },
+  {
+    breed: "Border collie",
+    coat: "Dubbele vacht standaard",
+    price: "€ 65",
+  },
   { breed: "Border terrier", coat: "Ruwharig", price: "€ 70" },
   { breed: "Boston terrier", coat: "Korthaar/glad", price: "€ 45" },
   { breed: "Boxer", coat: "Korthaar/glad", price: "€ 60" },
@@ -202,7 +218,7 @@ const breedPriceRows = [
     price: "€ 80",
     page: "/rassen/engelse-cocker-spaniel",
   },
-  { breed: "Corgi", coat: "Dubbele vacht", price: "€ 55" },
+  { breed: "Corgi", coat: "Dubbele vacht standaard", price: "€ 55" },
   { breed: "Coton de tulear", coat: "Langhaar/Bevedering", price: "€ 70" },
   { breed: "Dalmatier", coat: "Korthaar/glad", price: "€ 60" },
   {
@@ -238,7 +254,11 @@ const breedPriceRows = [
   { breed: "Duitse jacht terrier ruw", coat: "Ruwharig", price: "€ 80" },
   { breed: "Duitse staande hond glad", coat: "Korthaar/glad", price: "€ 65" },
   { breed: "Duitse staande hond ruw", coat: "Ruwharig", price: "€ 90" },
-  { breed: "Dwergkees / Pomeriaan", coat: "Dubbele vacht", price: "€ 60" },
+  {
+    breed: "Dwergkees / Pomeriaan",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    price: "€ 60",
+  },
   { breed: "Dwergpinscher", coat: "Korthaar/glad", price: "€ 45" },
   { breed: "Engelse Bulldog", coat: "Korthaar/glad", price: "€ 55" },
   {
@@ -253,7 +273,11 @@ const breedPriceRows = [
     coat: "Langhaar/Bevedering",
     price: "€ 85",
   },
-  { breed: "Finse spits", coat: "Dubbele vacht", price: "€ 60" },
+  {
+    breed: "Finse spits",
+    coat: "Dubbele vacht standaard",
+    price: "€ 60",
+  },
   {
     breed: "Flatcoated retriever",
     coat: "Langhaar/Bevedering",
@@ -267,7 +291,7 @@ const breedPriceRows = [
   { breed: "Galgo", coat: "Korthaar/glad", price: "€ 60" },
   {
     breed: "Golden retriever",
-    coat: "Dubbele vacht met bevedering",
+    coat: "Dubbele vacht standaard met bevedering",
     price: "€ 75 ",
     page: "/rassen/golden-retriever",
   },
@@ -285,7 +309,11 @@ const breedPriceRows = [
   },
   { breed: "Hollandse herder ruw", coat: "Ruwharig", price: "€ 80" },
   { breed: "Hovawart", coat: "Langhaar/Bevedering", price: "€ 75" },
-  { breed: "Husky", coat: "Dubbele vacht", price: "€ 80" },
+  {
+    breed: "Husky",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    price: "€ 80",
+  },
   {
     breed: "Ierse setter",
     coat: "Langhaar/Bevedering",
@@ -298,13 +326,17 @@ const breedPriceRows = [
   { breed: "Japanse spaniel", coat: "Langhaar/Bevedering", price: "€ 55" },
   {
     breed: "Keeshond klein / Dwergkees / Pomeriaan (<5kg)",
-    coat: "Dubbele vacht",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
     price: "€ 60",
   },
-  { breed: "Keeshond middel", coat: "Dubbele vacht", price: "€ 75" },
+  {
+    breed: "Keeshond middel",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    price: "€ 75",
+  },
   {
     breed: "Keeshond groot / Wolfskeeshond",
-    coat: "Dubbele vacht",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
     price: "€ 85",
   },
   { breed: "Kerry blue terrier", coat: "Krul/fleece", price: "€ 100" },
@@ -337,7 +369,7 @@ const breedPriceRows = [
   },
   {
     breed: "Labrador retriever",
-    coat: "Dubbele vacht/kort",
+    coat: "Dubbele vacht standaard",
     price: "€ 60",
     page: "/rassen/labrador-retriever",
   },
@@ -347,7 +379,7 @@ const breedPriceRows = [
   { breed: "Mechelse herder", coat: "Korthaar/glad", price: "€ 60" },
   {
     breed: "Mini Australische herder / Miniature Amerikaanse herder",
-    coat: "Dubbele vacht",
+    coat: "Dubbele vacht standaard",
     price: "€ 65",
   },
   {
@@ -362,7 +394,7 @@ const breedPriceRows = [
   { breed: "Norwich terrier", coat: "Ruwharig", price: "€ 80" },
   {
     breed: "Nova Scotia duck tolling retriever",
-    coat: "Dubbele vacht",
+    coat: "Dubbele vacht standaard",
     price: "€ 70",
     page: "/rassen/nova-scotia-duck-tolling-retriever",
   },
@@ -385,13 +417,29 @@ const breedPriceRows = [
     coat: "Krul/fleece",
     price: "€ 120",
   },
-  { breed: "Pomeranian / dwergkees", coat: "Dubbele vacht", price: "€ 60" },
-  { breed: "Pomsky", coat: "Dubbele vacht", price: "€ 70" },
+  {
+    breed: "Pomeranian / dwergkees",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    price: "€ 60",
+  },
+  {
+    breed: "Pomsky",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    price: "€ 70",
+  },
   { breed: "Powderpuff", coat: "Langhaar/Bevedering", price: "€ 55" },
   { breed: "Saluki", coat: "Korthaar/glad", price: "€ 60" },
-  { breed: "Samojeed", coat: "Dubbele vacht", price: "€ 90" },
+  {
+    breed: "Samojeed",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    price: "€ 90",
+  },
   { breed: "Schapendoes", coat: "Langhaar/Bevedering", price: "€ 85" },
-  { breed: "Schipperke", coat: "Dubbele vacht", price: "€ 55" },
+  {
+    breed: "Schipperke",
+    coat: "Dubbele vacht standaard",
+    price: "€ 55",
+  },
   { breed: "Schnauzer dwerg", coat: "Ruwharig", price: "€ 65" },
   { breed: "Schnauzer middel", coat: "Ruwharig", price: "€ 80" },
   { breed: "Schnauzer riezen", coat: "Ruwharig", price: "€ 100" },
@@ -401,12 +449,20 @@ const breedPriceRows = [
   { breed: "Shar pei", coat: "Korthaar/glad", price: "€ 60" },
   {
     breed: "Sheltie / Shetland sheepdog",
-    coat: "Dubbele vacht",
+    coat: "Dubbele vacht standaard",
     price: "€ 70",
   },
-  { breed: "Shiba inu", coat: "Dubbele vacht", price: "€ 65" },
+  {
+    breed: "Shiba inu",
+    coat: "Dubbele vacht standaard",
+    price: "€ 65",
+  },
   { breed: "Shih-tzu", coat: "Langhaar/Bevedering", price: "€ 65" },
-  { breed: "Siberische husky", coat: "Dubbele vacht", price: "€ 80" },
+  {
+    breed: "Siberische husky",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    price: "€ 80",
+  },
   { breed: "Sky terrier", coat: "Langhaar/Bevedering", price: "€ 70" },
   { breed: "Soft coated wheaten terrier", coat: "Ruwharig", price: "€ 70" },
   { breed: "Spaanse waterhond", coat: "Krul/fleece", price: "€ 85 – € 105" },
@@ -452,14 +508,22 @@ const breedPriceRows = [
     price: "€ 65",
   },
   { breed: "Whippet", coat: "Korthaar/glad", price: "€ 55" },
-  { breed: "Wolfskeeshond", coat: "Dubbele vacht", price: "€ 85" },
+  {
+    breed: "Wolfskeeshond",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    price: "€ 85",
+  },
   {
     breed: "Yorkshire terrier",
     coat: "Langhaar/Bevedering",
     price: "€ 60",
     page: "/rassen/yorkshire-terrier",
   },
-  { breed: "Zwitserse herder", coat: "Dubbele vacht", price: "€ 90" },
+  {
+    breed: "Zwitserse herder",
+    coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
+    price: "€ 90",
+  },
 ];
 
 const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
@@ -494,8 +558,7 @@ export default function Tarieven() {
                   <p className="content-block__sub">
                     Richtprijzen incl. 21% BTW. De definitieve prijs hangt af
                     van de vachtconditie en het gedrag van de hond. Voorlopig
-                    werken we alleen met dieren tot en met een gewicht van 30
-                    kg.
+                    werken we niet met XL-dieren (&gt;30 kg).
                   </p>
                   <div className="pricing-promo">
                     <p className="pricing-promo__item pricing-promo__item--current">
@@ -543,7 +606,8 @@ export default function Tarieven() {
                     />
                   </div>
                   <h3 className="breed-pricing__title">
-                    Rassentabel - Prijsindicatie per ras
+                    Rassentabel - Prijsindicatie per ras (geldig tot januari
+                    2027)
                   </h3>
                   <p className="breed-pricing__hint">
                     Selecteer een letter om de rassen en prijzen te bekijken
@@ -660,8 +724,14 @@ export default function Tarieven() {
                 <div className="pricing-table-wrap" id="vachttabel">
                   <h3 className="breed-pricing__title">
                     Vachttabel - Prijsindicatie per vachttype voor een volledige
-                    trimbeurt
+                    trimbeurt (geldig vanaf januari 2026 excl. korting)
                   </h3>
+                  <p className="breed-pricing__hint">
+                    Onderstaande prijzen dienen als richtlijn voor honden
+                    met een goed onderhouden vacht. Bij extreme klitten,
+                    vervilting of ongewenst gedrag vraagt dit extra tijd, daarom
+                    rekenen we dan een toeslag.
+                  </p>
                   <table className="pricing-table">
                     <thead>
                       <tr>
@@ -683,8 +753,7 @@ export default function Tarieven() {
                                 color: "var(--muted)",
                               }}
                             >
-                              (prijsindicatie - vanaf prijs - op basis van een
-                              goed verzorgde vacht)
+                              (prijsindicatie)
                             </small>
                             <small
                               className="treatment-row__desc"
@@ -803,7 +872,7 @@ export default function Tarieven() {
                 <div className="pricing-cards-mobile">
                   <h3 className="breed-pricing__title">
                     Vachttabel - Prijsindicatie per vachttype voor een volledige
-                    trimbeurt
+                    trimbeurt (geldig vanaf januari 2026 excl. korting)
                   </h3>
                   {pricingRows.map((row) => (
                     <div key={row.coatType} className="pricing-card-mobile">

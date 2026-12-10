@@ -30,7 +30,7 @@ const EVENT_TYPES = [
   {
     id: "kambeurt-hond",
     title: "Kambeurt Hond",
-    duration: "45 min",
+    duration: "30 min - 45 min",
     slug: "kambeurt-hond",
   },
   {

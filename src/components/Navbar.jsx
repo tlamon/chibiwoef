@@ -117,7 +117,7 @@ export default function Navbar() {
                     }
                     onClick={closeAll}
                   >
-                    Kambeurt
+                    Tussentijdse kambeurt
                   </NavLink>
                 </li>
                 <li>

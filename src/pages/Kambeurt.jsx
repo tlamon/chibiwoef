@@ -45,6 +45,12 @@ export default function Kambeurt() {
                   <li>Grondige borstel- en kambeurt</li>
                   <li>Losmaken en verwijderen van klitten en dode haren</li>
                   <li>Controle tot op de huid</li>
+                  <li>
+                    Optioneel: pootjes bijknippen en scheren, nagels vijlen
+                  </li>
+                  <li>
+                    Let op: extra kosten bij veel klitten (+€10 / kwartier)
+                  </li>
                 </ul>
               </p>
 
@@ -57,8 +63,9 @@ export default function Kambeurt() {
                   <p className="dienst__price">€ 20 – € 45</p>
                   <p className="dienst__duration">± 30 min</p>
                   <p className="dienst__examples">
-                    Bij veel klitten wordt extra tijd aangerekend (€ 15 per 15
-                    min).
+                    Bij veel klitten wordt extra tijd bovenop de basisprijs
+                    aangerekend! <br />
+                    (+€10 / kwartier).
                   </p>
                   <Link
                     to="/contact"
@@ -73,8 +80,10 @@ export default function Kambeurt() {
                 <strong>⚠️ </strong> Zit de vacht vol hardnekkige knopen en
                 vervilte plekken die moeilijk te verwijderen zijn, kiezen we
                 voor het welzijn van jouw dier en bespreken we samen een passend
-                alternatief. Dit voorkomt onnodige stress en/of pijn voor jouw
-                huisdier.
+                alternatief. Bv. scheren of meerdere korte sessies.
+                <br />
+                Dit voorkomt onnodige stress en pijn voor jouw huisdier. <br />
+                Een ontklit sessie duurt nooit langer dan 1 uur!
               </p>
             </div>
           </div>
