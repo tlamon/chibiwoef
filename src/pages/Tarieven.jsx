@@ -127,8 +127,8 @@ const pricingRows = [
   {
     coatType: "Ruwharig (plukken)",
     note: "Ambachtelijk handmatig plukwerk, wassen & drogen, nagels knippen en oren reinigen. Arbeidsintensieve rassen (Airedale, Kerry Blue, Ierse terrier…): € 90 – € 130",
-    xs: "€ 65",
-    s: "€ 75",
+    xs: "€ 70",
+    s: "€ 80",
     m: "€ 90",
     l: "€ 105",
   },
