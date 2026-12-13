@@ -567,10 +567,10 @@ export default function Tarieven() {
                         15% kennismakingskorting op alle trimbeurten!
                       </strong>
                     </p>
-                    <p className="pricing-promo__item pricing-promo__item--next">
+                    {/* <p className="pricing-promo__item pricing-promo__item--next">
                       januari 2027 t.e.m. maart 2027:
                       <strong>10% opstartkorting op alle trimbeurten!</strong>
-                    </p>
+                    </p> */}
 
                     <p className="pricing-promo__item label-blue">
                       Niet zeker welk ras of kruising jouw hond is?{" "}
@@ -727,10 +727,10 @@ export default function Tarieven() {
                     trimbeurt (geldig vanaf januari 2026 excl. korting)
                   </h3>
                   <p className="breed-pricing__hint">
-                    Onderstaande prijzen dienen als richtlijn voor honden
-                    met een goed onderhouden vacht. Bij extreme klitten,
-                    vervilting of ongewenst gedrag vraagt dit extra tijd, daarom
-                    rekenen we dan een toeslag.
+                    Onderstaande prijzen dienen als richtlijn voor honden met
+                    een goed onderhouden vacht. Bij extreme klitten, vervilting
+                    of ongewenst gedrag vraagt dit extra tijd, daarom rekenen we
+                    dan een toeslag.
                   </p>
                   <table className="pricing-table">
                     <thead>
