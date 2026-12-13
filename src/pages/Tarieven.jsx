@@ -606,8 +606,8 @@ export default function Tarieven() {
                     />
                   </div>
                   <h3 className="breed-pricing__title">
-                    Rassentabel - Prijsindicatie per ras (geldig tot januari
-                    2027)
+                    Rassentabel - Prijsindicatie per ras (korting geldig tot
+                    januari 2027)
                   </h3>
                   <p className="breed-pricing__hint">
                     Selecteer een letter om de rassen en prijzen te bekijken
@@ -724,7 +724,7 @@ export default function Tarieven() {
                 <div className="pricing-table-wrap" id="vachttabel">
                   <h3 className="breed-pricing__title">
                     Vachttabel - Prijsindicatie per vachttype voor een volledige
-                    trimbeurt (geldig vanaf januari 2026 excl. korting)
+                    trimbeurt (korting is geldig tot januari 2027)
                   </h3>
                   <p className="breed-pricing__hint">
                     Onderstaande prijzen dienen als richtlijn voor honden met
@@ -872,7 +872,7 @@ export default function Tarieven() {
                 <div className="pricing-cards-mobile">
                   <h3 className="breed-pricing__title">
                     Vachttabel - Prijsindicatie per vachttype voor een volledige
-                    trimbeurt (geldig vanaf januari 2026 excl. korting)
+                    trimbeurt (korting is geldig tot januari 2027)
                   </h3>
                   {pricingRows.map((row) => (
                     <div key={row.coatType} className="pricing-card-mobile">
