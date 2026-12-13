@@ -65,7 +65,7 @@ export default function Kambeurt() {
                   <p className="dienst__examples">
                     Bij veel klitten wordt extra tijd bovenop de basisprijs
                     aangerekend! <br />
-                    (+€10 / kwartier).
+                    (+€15 / uur).
                   </p>
                   <Link
                     to="/contact"

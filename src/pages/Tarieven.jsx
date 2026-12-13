@@ -56,7 +56,7 @@ const treatments = [
   },
   {
     name: "Bij extreme klitten",
-    price: "+ € 10/15min",
+    price: "+ € 15/uur",
   },
   {
     name: "Puppy gewenning – Deel 1: Meet & Greet (15-20 min)",
