@@ -217,9 +217,6 @@ export const breeds = [
         freqRow: {
           level: "hoog",
           label: "🔴 Hoog — thuis kammen: minimaal 3 à 4 keer per week",
-          price: "Was & Splash: € 65",
-          price2: "Volledige trimbeurt: € 80",
-          price3: "Tussentijdse borstel- & kambeurt: € 45",
         },
         warning:
           "Gecastreerde of gesteriliseerde Cockers krijgen vaak een hormoonvacht: de vacht wordt pluizig, krullend en niet meer te plukken. Zulke honden moeten volledig geknipt en/of geschoren worden om klitten te voorkomen.",
@@ -369,9 +366,6 @@ export const breeds = [
         freqRow: {
           level: "matig",
           label: "🟡 Matig — kammen en borstelen: 1 tot 2 keer per week",
-          price: "Was & Splash: € 60",
-          price2: "Volledige trimbeurt: € 80",
-          price3: "Tussentijdse borstel- & kambeurt: € 45",
         },
         warning:
           "Scheer een Flat-Coated Retriever nooit kaal. Net als bij de Golden Retriever werkt de dubbele vacht als een natuurlijke isolatielaag. Scheren verstoort dit systeem en de ondervacht kan stugger en wolliger teruggroeien.",
@@ -448,9 +442,6 @@ export const breeds = [
         freqRow: {
           level: "matig",
           label: "🟡 Matig — kammen en borstelen: 1 tot 2 keer per week",
-          price: "Was & Splash: € 60",
-          price2: "Volledige trimbeurt: € 80",
-          price3: "Tussentijdse borstel- & kambeurt: € 45",
         },
         warning:
           "Scheer een Golden Retriever nooit kaal. Hun dubbele vacht werkt als een natuurlijke isolatielaag. Als je de vacht afscheert, verstoor je dit systeem, groeit de ondervacht vaak stugger en wolliger terug, en kan de hond zijn warmte juist minder goed kwijt.",
@@ -557,7 +548,6 @@ export const breeds = [
           level: "laag",
           label:
             "🟢 Laag — 1 keer per week borstelen met een rubberen borstel of ondervachtkam (zoals een Furminator) om de dode onderwol los te maken",
-          price: "Volledige trimbeurt/Was & Splash: € 60",
         },
       },
       {
@@ -638,12 +628,9 @@ export const breeds = [
           level: "laag",
           label:
             "🟢 Laag tot Medium — 2 à 4 keer per jaar een rui- en opfrisbehandeling",
-          price: "Wassen & Korthaar rui-behandeling: € 45",
-          price2: "Tussentijdse plooi- & nagelverzorging: € 10",
-          price3: null,
         },
         warning:
-          "Doordat de Mopshond een brachycefaal ras is, kan hij slecht tegen hitte. Tijdens warme dagen of in een warme trimsalon is het belangrijk om de hond voldoende rust en koelte te bieden. Oververhitting kan leiden tot ernstige gezondheidsproblemen. Door hun compacte vorm staan hun tandjes vaak dicht op elkaar, daarom is het belangrijk om een goede mondhygiëne te handhaven, poets regelmatig de tanden en laat de tandjes controleren door een dierenarts.",
+          "Doordat de Mopshond een brachycefaal ras is, kan hij slecht tegen hitte. Tijdens warme dagen of in een warme trimsalon is het belangrijk om de hond voldoende rust en koelte te bieden. Oververhitting kan leiden tot ernstige gezondheidsproblemen. Door de compacte vorm van hun snuitje staan hun tandjes vaak heel dicht op elkaar, daarom is het belangrijk om een ook goede mondhygiëne te handhaven, poets de tanden 3-4 keer per week en laat ze regelmatig controleren door een dierenarts.",
       },
       {
         title: "Leuke Weetjes & Raskenmerken",
@@ -757,9 +744,6 @@ export const breeds = [
           level: "laag",
           label:
             "🟢 Laag — 2 à 3 beurten per jaar, afgestemd op de ruiperioden",
-          price: "Was & Splash: € 55",
-          price2: "Volledige trimbeurt: € 70",
-          price3: "Tussentijdse borstel- & kambeurt: € 35",
         },
         warning:
           "Scheer een Toller nooit kaal. Net als bij de Golden en Flat-Coat werkt de dubbele vacht als een natuurlijke isolatielaag en bescherming bij het zwemmen.",
@@ -858,14 +842,14 @@ export const breeds = [
         text: "In het oude China was de Pekingees heilig. Ze mochten uitsluitend worden bezeten door leden van het keizerlijke hof in de Verboden Stad. Gewone burgers die probeerden een Pekingees te stelen, riskeerden de doodstraf. De honden werden zelfs behandeld als royalty en hadden hun eigen bedienden.",
       },
       {
-        emoji: " sleeve",
+        emoji: "👘",
         title: "Mouwhondjes",
         text: "De allerkleinste Pekingezen stonden bekend als 'mouwhondjes'. De keizerlijke familie droeg deze mini-hondjes letterlijk in de brede, hangende mouwen van hun traditionele gewaden. Ze dienden niet alleen als gezelschap, maar ook als een soort levende kruik om de handen warm te houden.",
       },
       {
         emoji: "👃",
         title: "Gevoelig voor hitte",
-        text: "Vanwege hun extreem korte snuit (brachycefaal) kunnen Pekingezen hun warmte erg moeilijk kwijt via hijgen. In de zomer of in een warme trimsalon hebben ze snel last van ademhalingsproblemen. Koeling, rust en een airco zijn voor dit ras tijdens het trimmen van levensbelang!",
+        text: "Vanwege hun extreem korte snuit (brachycefaal) kunnen Pekingezen hun warmte erg moeilijk kwijt via hijgen. In de zomer of in een warm trimsalon krijgen ze snel last van ademhalingsproblemen. Koeling, voldoende rust en liefst ook een airco zijn voor dit ras tijdens warme periodes van levensbelang!",
       },
     ],
     sections: [
