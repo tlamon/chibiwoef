@@ -458,7 +458,11 @@ const breedPriceRows = [
     price: "€ 65",
   },
   { breed: "Shih-tzu scheren", coat: "Langhaar/Bevedering", price: "€ 65" },
-  { breed: "Shih-tzu knippen", coat: "Langhaar/Bevedering", price: "€ 75" },
+  {
+    breed: "Shih-tzu knippen (lang haar)",
+    coat: "Langhaar/Bevedering",
+    price: "€ 75",
+  },
   {
     breed: "Siberische husky",
     coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
@@ -611,8 +615,8 @@ export default function Tarieven() {
                     januari 2027)
                   </h3>
                   <p className="breed-pricing__hint">
-                    Selecteer een letter om de rassen en prijzen te bekijken
-                    voor een{" "}
+                    Selecteer een letter om de rassen en (vanaf) prijzen te
+                    bekijken voor een{" "}
                     <u>
                       <a href="/diensten/trimbeurt-honden">
                         volledige trimbeurt

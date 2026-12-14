@@ -867,9 +867,6 @@ export const breeds = [
           level: "hoog",
           label:
             "🔴 Hoog — Elke 6 à 8 weken intensieve verzorging (of vaker thuis borstelen)",
-          // price: "Was & Splash: € 45",
-          // price2: "Volledige trimbeurt (Korthaar/Model): € 65",
-          // price3: "Tussentijdse borstel- & kambeurt: € 40",
         },
         warning:
           "Scheer de dubbele vacht van een Pekingees bij voorkeur niet volledig kaal. De vacht beschermt de kwetsbare huid tegen zonnebrand en helpt (ondanks de dikte) paradoxaal genoeg bij de thermoregulatie, mits deze volledig klitvrij en uitgewold is.",
@@ -987,9 +984,6 @@ export const breeds = [
           level: "regelmatig",
           label:
             "🟡 Regelmatig - minimaal 2 tot 3 keer per week thuis borstelen",
-          // price: "Was & Splash (Tussentijds): € 35",
-          // price2: "Volledige trimbeurt (Knippen/Model): € 60",
-          // price3: "Tussentijdse borstel- & kambeurt: € 20",
         },
         warning:
           "Gebruik thuis nooit een gewone hondenborstel met dikke nopjes; deze trekken de fijne zijdeharen kapot. Kies altijd voor een zachte slickerborstel zonder nopjes en een fijne metalen kam om tot diep op de huid te controleren.",
