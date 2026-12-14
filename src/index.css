@@ -1534,13 +1534,13 @@ h4 {
 }
 
 .pricing-note {
-  color: var(--muted);
   font-style: italic;
   margin: 20px 0;
   text-align: center;
   padding: 20px;
   border-radius: var(--radius-lg);
   border: 3px solid peachpuff;
+  background-color: var(--ocre-light);
 }
 .pricing-note strong {
   font-size: 1.6rem;

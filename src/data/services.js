@@ -18,7 +18,7 @@ export const services = [
         items: [
           "Grondig wassen met een professionele shampoo afgestemd op het vachttype",
           "Drogen met de high-velocity waterblazer en föhn",
-          "Nagels knippen of vijlen",
+          "Nagels knippen en/of vijlen",
           "Oren reinigen",
           "Oppervlakkige borstelbeurt om de vacht klitvrij te maken",
         ],

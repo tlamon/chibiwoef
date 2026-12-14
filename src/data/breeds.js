@@ -48,46 +48,26 @@ export const breeds = [
       {
         emoji: "🧸",
         title: "Geen 'erkend' hondenras",
-        text: "Hoewel je ze op elke straathoek ziet, is de Doodle officieel geen erkend hondenras door de FCI. Het is een kruising. Hierdoor is elke vacht een verrassing: de ene Doodle heeft dikke poedelkrullen (wool coat), de ander losse golven (fleece coat) en een enkeling heeft stugge haren (hair coat). Wist je trouwens dat de doodle voor 75% uit poedelgenen bestaat? Vandaar hun hoge intelligentie en trainbaarheid.",
+        text: "Hoewel je ze op elke straathoek ziet, wordt de Doodle niet officieel als hondenras erkend door de FCI. Het is een kruising. Hierdoor is elke vacht een verrassing: de ene Doodle heeft dikke poedelkrullen (wool coat), de ander losse golven (fleece coat) en een enkeling heeft stugge haren (hair coat). Wist je trouwens dat de doodle voor 75% uit poedelgenen bestaat? Het zijn intelligente honden die (doorgaans) makkelijk getraind kunnen worden.",
       },
       {
         emoji: "🌪️",
         title: "Wandelende stofzuigers",
-        text: "Omdat een Doodle-vacht zo dicht en wollig is, werkt deze buiten als een magneet voor de natuur. Takjes, blaadjes, zand en klisbollen blijven moeiteloos in de vacht haken. Na een boswandeling nemen ze vaak het halve bos mee naar binnen!",
+        text: "Omdat een Doodle-vacht zo dicht en wollig is, werkt deze buiten als een magneet voor allerlei. Takjes, blaadjes, zand enz. reizen graag mee in de vacht van jouw schat. Daarom is het nuttig om de vacht na een wandeling goed te controleren en te borstelen.",
       },
     ],
     sections: [
       {
-        title: "Trimfrequentie & Tarieven",
+        title: "Trimfrequentie",
         type: "html",
         content:
-          "De Doodle-vacht behoort tot de absolute topklasse qua onderhoudsintensiviteit. Omdat ze nauwelijks tot niet verharen, blijven alle dode haren in de vacht zitten. Wordt dit niet losgemaakt? Dan transformeert de vacht binnen no-time in een harde viltlaag die pijnlijk strak op de huid zit. Een Doodle moet elke <strong>6 à 8 weken</strong> naar het trimsalon voor een professionele behandeling. Omdat het type vacht (krul of fleece) en het gedrag van de hond de behandeltijd sterk beïnvloeden, werken wij met transparante <strong>vanaf-prijzen</strong> per gewichtsklasse:" +
+          "De vacht van een doodle vraagt om regelmatig onderhoud, omdat deze meestal niet zelfreinigend is en snel vervilt of in de klit raakt. Omdat ze nauwelijks tot niet verharen, blijven dode haren en wol in de vacht zitten. Wordt dit niet losgemaakt en grondig gekamd? Dan transformeert de vacht binnen no-time in een harde viltlaag die pijnlijk strak op de huid zit. <a href='#tips'><u>Lees hier enkele tips hoe je de vacht thuis kunt onderhouden</u></a>. <br />Een bezoek aan de trimsalon elke <strong>6 tot 8 weken</strong> houdt de vacht op een praktische lengte en voorkomt dat klitten vastgroeien.<br />Omdat het type vacht (krul of fleece) en het gedrag van de hond de behandeltijd sterk beïnvloeden, werken wij met <strong>vanaf-prijzen</strong> per gewichtsklasse:" +
           "<ul style='padding-left:1.8rem;margin:0.6rem 0'>" +
-          "<li><strong>Doodle mini/extra klein (<5kg):</strong> Voor de allerkleinste Doodles, zoals de Toy Doodle. Heeft de kortste behandeltijd.</li>" +
-          "<li><strong>Doodle Klein (5-10kg):</strong> Ideaal voor handzame varianten (zoals de Cockapoo of Mini Doodle). Heeft een kortere behandeltijd.</li>" +
-          "<li><strong>Doodle Middel (10-20kg):</strong> De meest voorkomende, actieve gezinshond-grootte (Medium Labradoodle).</li>" +
+          "<li><strong>Doodle extra klein (<5kg):</strong> Voor de allerkleinsten, zoals de Toy Doodle. Heeft de kortste behandeltijd.</li>" +
+          "<li><strong>Doodle klein (5-10kg):</strong> (Cockapoo, Mini Doodle)</li>" +
+          "<li><strong>Doodle Middel (10-20kg):</strong> De meest voorkomende doodles (medium Labradoodle).</li>" +
           "<li><strong>Doodle Groot (>20kg):</strong> Vraagt de maximale behandeltijd en aanzienlijk meer droog- en knipwerk wegens het grote oppervlak (Standaard Labradoodle of Bernedoodle).</li>" +
-          "</ul>" +
-          "<ol style='padding-left:1.8rem'>" +
-          "<li><strong>Volledige trimbeurt:</strong> Inclusief wassen met professionele shampoo, conditioner, handmatig droogblazen, volledig doorkammen en modelleren met de schaar of opzetkammen.</li>" +
-          "<li><strong>Tussentijdse was- & blaasbeurt:</strong> Dé perfecte onderhoudsbeurt tussen twee grote trimbeurten in. De vacht wordt gewassen, gevoed met conditioner, volledig droog- en uitgeblazen met de waterblazer en grondig doorgekamd om klitten tijdig te verwijderen.</li>" +
-          "<li><strong>Huid- en oorverzorging:</strong> Inspectie en milde reiniging van de gehoorgang en het knippen van de nagels is bij elke behandeling standaard inbegrepen.</li>" +
-          "</ol>",
-        freqRow: {
-          level: "hoog",
-          label:
-            "🔴 Hoog — minimaal 3 tot 4 keer per week grondig borstelen (vanaf de huid)",
-          price: "Volledige trimbeurt - Extra klein (<5kg): Vanaf € 75",
-          price: "Volledige trimbeurt - Klein (5-10kg): Vanaf € 80",
-          price2: "Volledige trimbeurt - Middel (10-20kg): Vanaf € 100",
-          price3: "Volledige trimbeurt - Groot (>20kg): Vanaf € 120",
-          price4:
-            "Was- & Blaasbeurt (Was & Splash) - Klein: € 45 | Middel: € 60 | Groot: € 75",
-          price5:
-            "Meerprijs bij zware klitten/vilt (per kwartier extra werk): € 15",
-        },
-        warning:
-          "Onze tarieven zijn gebaseerd op een klitvrije vacht en een meewerkende hond. Als een Doodle ernstig vervilt in het salon binnenkomt, is er uit het oogpunt van dierenwelzijn vaak maar één milde optie: kort scheren. Het ontvilten van een volledig vervilte vacht is voor de hond pijnlijk en beschadigt de huid. Goed thuisborstelen voorkomt deze 'kort-en-kaal-beurt'!",
+          "</ul>",
       },
       {
         title: "De Vacht: Fleece vs. Wool",
@@ -97,18 +77,19 @@ export const breeds = [
           "<ul style='padding-left:1.8rem;margin:0.6rem 0'>" +
           "<li><strong>Fleece Coat (Golvend/Zacht):</strong> Deze vacht heeft losse golven of krullen en voelt zijdezacht aan. Het vraagt veel borstelwerk omdat er makkelijk pluisklitten in ontstaan.</li>" +
           "<li><strong>Wool Coat (Krullend/Dicht):</strong> Deze lijkt erg op de poedelvacht. Het is een zeer dichte vacht met spiraalkrullen die nauwelijks vuil doorlaat, maar enorm snel vilt bij de huid.</li>" +
-          "</ul>" +
-          "Beide vachttypes worden in het trimsalon <strong>nooit geplukt</strong>, maar met de hand geknipt, geëffileerd of met speciale opzetkammen op de tondeuse gemodelleerd naar de gewenste 'teddybeer-look'.",
+          "</ul>",
       },
       {
-        title: "Thuisverzorging: De Gouden Regels",
+        title: "Thuisverzorging",
         type: "html",
         content:
-          "Thuisverzorging is bij een Doodle 80% van het werk. Gebruik de juiste materialen om het je makkelijk te maken:" +
+          "<a id='tips'>Thuisverzorging</a> is bij een Doodle 80% van het werk. Hun vacht vraagt veel aandacht en tijd. Het is belangrijk om regelmatig te borstelen, zodat klitten tijdig verwijderd worden en de vacht gezond blijft. Wij raden aan om minstens 1 keer per week grondig te borstelen (tot op de huid) met een stevige slickerborstel. Tijdens de vachtwissel or bij een krullende vacht doe je dit best 3-4 keer per week. Hier zijn enkele tips:" +
           "<ol style='padding-left:1.8rem;margin:0.6rem 0'>" +
-          "<li><strong>Lijngewijs borstelen:</strong> Schuif de vacht omhoog en borstel laagje voor laagje vanaf de huid naar buiten met een stevige slickerborstel (zoals een Activet). Alleen over de bovenkant aaien heeft geen zin.</li>" +
-          "<li><strong>De nacontrole:</strong> Ga na het borstelen áltijd met een metalen kam door de vacht. Blijft de kam hangen? Then zit er nog een klit.</li>" +
-          "<li><strong>Focuszones:</strong> Schenk extra aandacht aan de oksels, de liezen, achter de oren en de snuit (waar eten in blijft hangen).</li>" +
+          "<li><strong>Lijngewijs borstelen:</strong> Schuif de vacht omhoog en borstel laagje voor laagje vanaf de huid naar buiten met een stevige slickerborstel. Borstel tot op de huid, de bovenkant alleen is niet genoeg.</li>" +
+          "<li><strong>De nacontrole:</strong> Ga na het borstelen altijd met een metalen kam door de vacht. Blijft de kam hangen? Dan zit er nog een knoop.</li>" +
+          "<li><strong>Focuszones:</strong> Schenk extra aandacht aan de oksels, de liezen, achter de oren, onder de halsband/tuig, de snuit (waar eten in blijft hangen) en aan de broek, rond de staart.</li>" +
+          "<li><strong>Vind je hond het kammen niet leuk?:</strong> doe het dan in kleine stapjes op rustige momenten, begin met korte sessies per lichaamsdeel (bv. 5 minuten per dag). <br /> Maak het een positieve ervaring voor jouw hondje via een spelletje of een lekkere beloning (snuffelmat, kong, ...). Vergeet jezelf ook niet te belonen ;)<br /> Na ongeveer 2 weken oefenen merk je al verschil en vinden veel honden het korte spa-momentje best leuk!</li>" +
+          "<li><strong>Natte vacht:</strong> Laat een natte vacht na een wandeling niet vanzelf drogen, water en vocht zorgen voor vilt en irriteren de huid. Droog en borstel de vacht. </li>" +
           "</ol>",
       },
       {
@@ -158,8 +139,8 @@ export const breeds = [
           {
             title: "Wassen & Krachtig Uitblazen",
             items: [
-              "Grondig wassen met een diepreinigende shampoo, gevolgd door een intensief voedende conditioner om het haar elastisch te maken.",
-              "Droogblazen met de waterblazer. De krachtige luchtstroom blaast de krullen recht (stretchen), waardoor eventuele diepe miniklitten direct zichtbaar worden en de vacht makkelijker te knippen is.",
+              "Grondig wassen met een diepreinigende shampoo en voedende conditioner om het haar elastisch te maken.",
+              "Droogblazen met de waterblazer. De krachtige luchtstroom blaast de krullen recht (stretchen), hierdoor krijgt de vacht een mooiere afwerking tijdens het knippen en/of scheren. ",
             ],
           },
           {
@@ -285,7 +266,7 @@ export const breeds = [
           {
             title: "Voorbereiding",
             items: [
-              "Nagels knippen of vijlen",
+              "Nagels knippen en/of vijlen",
               "Oren reinigen; Cockers zijn bijzonder gevoelig voor oorontstekingen door hun afgesloten gehoorgang.",
               "Losse klitten en vacht borstelen met een slickerborstel.",
               "Eventueel een waterblazer om vuil en losse haren uit de vacht te blazen.",
@@ -404,7 +385,7 @@ export const breeds = [
           {
             title: "Voorbereiding",
             items: [
-              "Nagels knippen of vijlen.",
+              "Nagels knippen en/of vijlen.",
               "Oren reinigen met een milde oorreinigingsoplossing.",
               "Losse vacht en huidschilfers loswerken met een rubber curry, hark, slicker en/of plukmes.",
               "Waterblazer om de vuiligheid en dode haren in de vacht los te maken.",
@@ -486,7 +467,7 @@ export const breeds = [
           {
             title: "Kleine verzorging",
             items: [
-              "Nagels knippen of vijlen",
+              "Nagels knippen en/of vijlen",
               "Oren nakijken en reinigen indien nodig",
               "Losse vacht en huidschilfers loswerken met een rubberen borstel, uitwolzaag, puimsteen of trimmes.",
               "Drogen met de waterblazer om losse en dode haren los te maken.",
@@ -798,7 +779,7 @@ export const breeds = [
           {
             title: "Voorbereiding",
             items: [
-              "Nagels knippen of vijlen.",
+              "Nagels knippen en/of vijlen.",
               "Oren reinigen -> Tollers zijn waterliefhebbers, dus de oren worden extra in de gaten gehouden op vocht en infecties.",
               "Losse vacht loswerken met een rubbere kam of ontwoller.",
               "Waterblazer om vuil en losse haren uit de vacht te blazen.",
@@ -902,9 +883,9 @@ export const breeds = [
           level: "hoog",
           label:
             "🔴 Hoog — Elke 6 à 8 weken intensieve verzorging (of vaker thuis borstelen)",
-          price: "Was & Splash: € 45",
-          price2: "Volledige trimbeurt (Korthaar/Model): € 65",
-          price3: "Tussentijdse borstel- & kambeurt: € 40",
+          // price: "Was & Splash: € 45",
+          // price2: "Volledige trimbeurt (Korthaar/Model): € 65",
+          // price3: "Tussentijdse borstel- & kambeurt: € 40",
         },
         warning:
           "Scheer de dubbele vacht van een Pekingees bij voorkeur niet volledig kaal. De vacht beschermt de kwetsbare huid tegen zonnebrand en helpt (ondanks de dikte) paradoxaal genoeg bij de thermoregulatie, mits deze volledig klitvrij en uitgewold is.",
@@ -1022,9 +1003,9 @@ export const breeds = [
           level: "regelmatig",
           label:
             "🟡 Regelmatig - minimaal 2 tot 3 keer per week thuis borstelen",
-          price: "Was & Splash (Tussentijds): € 35",
-          price2: "Volledige trimbeurt (Knippen/Model): € 60",
-          price3: "Tussentijdse borstel- & kambeurt: € 20",
+          // price: "Was & Splash (Tussentijds): € 35",
+          // price2: "Volledige trimbeurt (Knippen/Model): € 60",
+          // price3: "Tussentijdse borstel- & kambeurt: € 20",
         },
         warning:
           "Gebruik thuis nooit een gewone hondenborstel met dikke nopjes; deze trekken de fijne zijdeharen kapot. Kies altijd voor een zachte slickerborstel zonder nopjes en een fijne metalen kam om tot diep op de huid te controleren.",

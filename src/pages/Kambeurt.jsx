@@ -48,9 +48,7 @@ export default function Kambeurt() {
                   <li>
                     Optioneel: pootjes bijknippen en scheren, nagels vijlen
                   </li>
-                  <li>
-                    Let op: extra kosten bij veel klitten (+€10 / kwartier)
-                  </li>
+                  <li>Let op: extra kosten bij veel klitten (+€15 / uur)</li>
                 </ul>
               </p>
 
@@ -60,10 +58,10 @@ export default function Kambeurt() {
 
               <div className="dienst__cards">
                 <div className="dienst__card">
-                  <p className="dienst__price">€ 20 – € 45</p>
-                  <p className="dienst__duration">± 30 min</p>
+                  <p className="dienst__price">€ 25 – € 55</p>
+                  <p className="dienst__duration">30-60 min</p>
                   <p className="dienst__examples">
-                    Bij veel klitten wordt extra tijd bovenop de basisprijs
+                    Bij veel klitten wordt een extra kost bovenop de basisprijs
                     aangerekend! <br />
                     (+€15 / uur).
                   </p>
@@ -80,7 +78,7 @@ export default function Kambeurt() {
                 <strong>⚠️ </strong> Zit de vacht vol hardnekkige knopen en
                 vervilte plekken die moeilijk te verwijderen zijn, kiezen we
                 voor het welzijn van jouw dier en bespreken we samen een passend
-                alternatief. Bv. scheren of meerdere korte sessies.
+                alternatief bv. scheren of meerdere korte sessies.
                 <br />
                 Dit voorkomt onnodige stress en pijn voor jouw huisdier. <br />
                 Een ontklit sessie duurt nooit langer dan 1 uur!
