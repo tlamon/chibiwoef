@@ -157,10 +157,11 @@ const getDiscountedBreedPrice = (price, discount) => {
 
 const breedPriceRows = [
   { breed: "Affenpinscher", coat: "Ruwharig", price: "€ 60" },
-  { breed: "Afgaanse windhond", coat: "Langhaar/Bevedering", price: "€ 100" },
+  { breed: "Afgaanse windhond", coat: "Langhaar/Bevedering", price: "€ 110" },
   { breed: "Airedale terrier", coat: "Ruwharig", price: "€ 130" },
+  { breed: "Akita Inu", coat: "Dubbele vacht standaard", price: "€ 85" },
   { breed: "Amerikaanse Bulldog", coat: "Korthaar/glad", price: "€ 60" },
-  { breed: "Amerikaanse cocker", coat: "Langhaar/Bevedering", price: "€ 100" },
+  { breed: "Amerikaanse cocker", coat: "Langhaar/Bevedering", price: "€ 110" },
   {
     breed: "Amerikaanse Staffordshire terrier",
     coat: "Korthaar/glad",
@@ -169,7 +170,7 @@ const breedPriceRows = [
   {
     breed: "Australische herder / Aussie",
     coat: "Dubbele vacht standaard",
-    price: "€ 75",
+    price: "€ 80",
   },
   {
     breed: "Australische herder mini / Miniature Amerikaanse herder",
@@ -177,19 +178,25 @@ const breedPriceRows = [
     price: "€ 65",
   },
   { breed: "Australische terrier", coat: "Ruwharig", price: "€ 60" },
+  { breed: "Barbet", coat: "Krul/fleece", price: "€ 110" },
   { breed: "Basenji", coat: "Korthaar/glad", price: "€ 55" },
   { breed: "Basset fauve de Bretagne", coat: "Ruwharig", price: "€ 75" },
-  { breed: "Basset hound", coat: "Korthaar/glad", price: "€ 70" },
+  { breed: "Basset hound", coat: "Korthaar/glad", price: "€ 60" },
   { breed: "Beagle", coat: "Korthaar/glad", price: "€ 55" },
   { breed: "Bearded collie", coat: "Langhaar/Bevedering", price: "€ 90" },
   { breed: "Bedlington terrier", coat: "Krul/fleece", price: "€ 70" },
-  { breed: "Belgische Griffon", coat: "Ruwharig", price: "€ 70" },
+  {
+    breed: "Belgische Griffon (Brabancon)",
+    coat: "Korthaar/glad",
+    price: "€ 60",
+  },
+  { breed: "Belgische Griffon", coat: "Ruwharig", price: "€ 80" },
   { breed: "Bichon frise", coat: "Krul/fleece", price: "€ 80" },
-  { breed: "Boemer", coat: "Korthaar/glad", price: "€ 55" },
+  { breed: "Boemer", coat: "Langhaar/Bevedering", price: "€ 65" },
   {
     breed: "Border collie",
     coat: "Dubbele vacht standaard",
-    price: "€ 75",
+    price: "€ 77",
   },
   { breed: "Border terrier", coat: "Ruwharig", price: "€ 70" },
   { breed: "Boston terrier", coat: "Korthaar/glad", price: "€ 50" },
@@ -198,7 +205,7 @@ const breedPriceRows = [
   { breed: "Bulldog Frans / Frenchy", coat: "Korthaar/glad", price: "€ 55" },
   { breed: "Bulldog Engels", coat: "Korthaar/glad", price: "€ 55" },
   { breed: "Bull terrier", coat: "Korthaar/glad", price: "€ 60" },
-  { breed: "Brabancon", coat: "Korthaar/glad", price: "€ 45" },
+  { breed: "Brabancon", coat: "Korthaar/glad", price: "€ 60" },
   { breed: "Brusselse Griffon", coat: "Ruwharig", price: "€ 70" },
   { breed: "Cairn terrier", coat: "Ruwharig", price: "€ 70" },
   {
@@ -311,16 +318,16 @@ const breedPriceRows = [
   { breed: "Grand Basset Griffon Vendeen", coat: "Ruwharig", price: "€ 70" },
   { breed: "Griffon Bruxellois / Belge", coat: "Ruwharig", price: "€ 70" },
   { breed: "Griffon Korthals", coat: "Ruwharig", price: "€ 90" },
-  { breed: "Groenendaler", coat: "Langhaar/Bevedering", price: "€ 75" },
+  { breed: "Groenendaler", coat: "Langhaar/Bevedering", price: "€ 80" },
   { breed: "Havanezer", coat: "Langhaar/Bevedering", price: "€ 70" },
   { breed: "Heidewachtel", coat: "Ruwharig", price: "€ 70" },
   {
     breed: "Hollandse herder kort/lang",
     coat: "Langhaar/Bevedering",
-    price: "€ 70 / € 75",
+    price: "€ 70 / € 80",
   },
   { breed: "Hollandse herder ruw", coat: "Ruwharig", price: "€ 80" },
-  { breed: "Hovawart", coat: "Langhaar/Bevedering", price: "€ 75" },
+  { breed: "Hovawart", coat: "Langhaar/Bevedering", price: "€ 80" },
   {
     breed: "Husky",
     coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
@@ -334,7 +341,7 @@ const breedPriceRows = [
   { breed: "Ierse terrier", coat: "Ruwharig", price: "€ 90" },
   { breed: "Italiaans windhondje", coat: "Korthaar/glad", price: "€ 45" },
   { breed: "Jack Russell terrier kort", coat: "Korthaar/glad", price: "€ 45" },
-  { breed: "Jack Russell terrier ruw", coat: "Ruwharig", price: "€ 70" },
+  { breed: "Jack Russell terrier ruw", coat: "Ruwharig", price: "€ 75" },
   { breed: "Japanse spaniel", coat: "Langhaar/Bevedering", price: "€ 55" },
   {
     breed: "Keeshond klein / Dwergkees / Pomeriaan (<5kg)",
@@ -349,11 +356,11 @@ const breedPriceRows = [
   {
     breed: "Keeshond groot / Wolfskeeshond",
     coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
-    price: "€ 85",
+    price: "€ 83",
   },
   { breed: "Kerry blue terrier", coat: "Krul/fleece", price: "€ 100" },
   { breed: "Kooikerhondje", coat: "Langhaar/Bevedering", price: "€ 60" },
-  { breed: "Laekense herder", coat: "Ruwharig", price: "€ 75" },
+  { breed: "Laekense herder", coat: "Ruwharig", price: "€ 80" },
 
   {
     breed: "Labradoedel extra klein (<5kg)",
