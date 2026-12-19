@@ -326,7 +326,7 @@ const breedPriceRows = [
   {
     breed: "Golden retriever",
     coat: "Dubbele vacht standaard met bevedering",
-    price: "€ 95 ",
+    price: "€ 85 ",
     page: "/rassen/golden-retriever",
   },
   { breed: "Gordon setter", coat: "Langhaar/Bevedering", price: "€ 85" },
