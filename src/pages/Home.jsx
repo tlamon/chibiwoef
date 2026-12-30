@@ -78,8 +78,8 @@ export default function Home() {
                 Welkom! <span className="emoji">🐶</span>
               </div> */}
               <div className="hero__badge ">
-                <span className="emoji">🎉</span> 15% opstartkorting op alle
-                trimbeurten!
+                <span className="emoji">🎉</span> We wensen jullie een gezond en
+                warm 2027!<span className="emoji">🎉</span>
               </div>
             </div>
             <h1 className="hero__title">ChibiWoef</h1>
@@ -109,11 +109,11 @@ export default function Home() {
 
           <div className="hero__visual">
             <div className="hero__blob" />
-            <div className="hero__speech-bubble" aria-hidden="true">
+            {/* <div className="hero__speech-bubble" aria-hidden="true">
               🎉 15% korting
               <br />
               t.e.m. december!
-            </div>
+            </div> */}
             <div className="hero__img">
               <img
                 src={HeroImg}

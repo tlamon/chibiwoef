@@ -134,27 +134,6 @@ const pricingRows = [
   },
 ];
 
-const formatEuro = (amount) => `€ ${amount}`;
-
-const parseEuro = (price) => Number(price.replace(/[^\d]/g, ""));
-
-const getDiscountedPrice = (price, discount) => {
-  const discountedAmount = parseEuro(price) * (1 - discount);
-  // Afronden op € 0,50 nauwkeurig
-  const roundedAmount = Math.round(discountedAmount * 2) / 2;
-  return formatEuro(roundedAmount);
-};
-
-// handles single prices and ranges like "€ 75 – € 95"
-const getDiscountedBreedPrice = (price, discount) => {
-  if (!price || !/\d/.test(price)) return null;
-  if (price.includes("–")) {
-    const [lo, hi] = price.split("–").map((p) => p.trim());
-    return `${getDiscountedPrice(lo, discount)} – ${getDiscountedPrice(hi, discount)}`;
-  }
-  return getDiscountedPrice(price, discount);
-};
-
 const breedPriceRows = [
   { breed: "Affenpinscher", coat: "Ruwharig", price: "€ 60" },
   { breed: "Afgaanse windhond", coat: "Langhaar/Bevedering", price: "€ 110" },
@@ -370,12 +349,12 @@ const breedPriceRows = [
   {
     breed: "Keeshond middel",
     coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
-    price: "€ 75",
+    price: "€ 70",
   },
   {
     breed: "Keeshond groot / Wolfskeeshond",
     coat: "Dubbele vacht intensief (rijke/compacte onderwol)",
-    price: "€ 83",
+    price: "€ 75",
   },
   { breed: "Kerry blue terrier", coat: "Krul/fleece", price: "€ 100" },
   { breed: "Kooikerhondje", coat: "Langhaar/Bevedering", price: "€ 60" },
@@ -587,7 +566,6 @@ const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 
 export default function Tarieven() {
   const [selectedLetter, setSelectedLetter] = useState("A");
-  const currentDiscount = 0.15;
 
   useEffect(() => {
     document.title = "Tarieven – ChibiWoef";
@@ -617,36 +595,20 @@ export default function Tarieven() {
                     van de vachtconditie en het gedrag van de hond. Voorlopig
                     werken we niet met XL-dieren (&gt;30 kg).
                   </p>
-                  <div className="pricing-promo">
-                    <p className="pricing-promo__item pricing-promo__item--current">
-                      Opstartactie september t.e.m. december 2026:
-                      <strong>
-                        15% kennismakingskorting op alle trimbeurten!
-                      </strong>
-                    </p>
-                    {/* <p className="pricing-promo__item pricing-promo__item--next">
-                      januari 2027 t.e.m. maart 2027:
-                      <strong>10% opstartkorting op alle trimbeurten!</strong>
-                    </p> */}
-
-                    <p className="pricing-promo__item label-blue">
-                      Niet zeker welk ras of kruising jouw hond is?{" "}
-                      <a
-                        href="#vachttabel"
-                        style={{ textDecoration: "underline" }}
-                      >
-                        Bekijk de vachttabel onderaan
-                      </a>{" "}
-                      of{" "}
-                      <Link
-                        to="/contact"
-                        style={{ textDecoration: "underline" }}
-                      >
-                        geef een seintje
-                      </Link>
-                      .
-                    </p>
-                  </div>
+                  <p className="label-blue">
+                    Niet zeker welk ras of kruising jouw hond is?{" "}
+                    <a
+                      href="#vachttabel"
+                      style={{ textDecoration: "underline" }}
+                    >
+                      Bekijk de vachttabel onderaan
+                    </a>{" "}
+                    of{" "}
+                    <Link to="/contact" style={{ textDecoration: "underline" }}>
+                      geef een seintje
+                    </Link>
+                    .
+                  </p>
                 </div>
 
                 {/* Rassentabel */}
@@ -663,8 +625,7 @@ export default function Tarieven() {
                     />
                   </div>
                   <h3 className="breed-pricing__title">
-                    Rassentabel - Prijsindicatie per ras (korting geldig tot
-                    januari 2027)
+                    Rassentabel - Prijsindicatie per ras
                   </h3>
                   <p className="breed-pricing__hint">
                     Selecteer een letter om de rassen en (vanaf) prijzen te
@@ -725,15 +686,7 @@ export default function Tarieven() {
                               )}
                             </span>
                             <span className="breed-pricing__price">
-                              <span className="pricing-price pricing-price--original">
-                                {row.price}
-                              </span>
-                              <span className="pricing-price pricing-price--promo">
-                                {getDiscountedBreedPrice(
-                                  row.price,
-                                  currentDiscount,
-                                )}
-                              </span>
+                              <span className="pricing-price">{row.price}</span>
                             </span>
                           </li>
                         ))}
@@ -781,7 +734,7 @@ export default function Tarieven() {
                 <div className="pricing-table-wrap" id="vachttabel">
                   <h3 className="breed-pricing__title">
                     Vachttabel - Prijsindicatie per vachttype voor een volledige
-                    trimbeurt (korting is geldig tot januari 2027)
+                    trimbeurt
                   </h3>
                   <p className="breed-pricing__hint">
                     Onderstaande prijzen dienen als richtlijn voor honden met
@@ -888,36 +841,16 @@ export default function Tarieven() {
                             </span>
                           </td>
                           <td>
-                            <span className="pricing-price pricing-price--original">
-                              {row.xs}
-                            </span>
-                            <span className="pricing-price pricing-price--promo">
-                              {getDiscountedPrice(row.xs, currentDiscount)}
-                            </span>
+                            <span className="pricing-price">{row.xs}</span>
                           </td>
                           <td>
-                            <span className="pricing-price pricing-price--original">
-                              {row.s}
-                            </span>
-                            <span className="pricing-price pricing-price--promo">
-                              {getDiscountedPrice(row.s, currentDiscount)}
-                            </span>
+                            <span className="pricing-price">{row.s}</span>
                           </td>
                           <td>
-                            <span className="pricing-price pricing-price--original">
-                              {row.m}
-                            </span>
-                            <span className="pricing-price pricing-price--promo">
-                              {getDiscountedPrice(row.m, currentDiscount)}
-                            </span>
+                            <span className="pricing-price">{row.m}</span>
                           </td>
                           <td>
-                            <span className="pricing-price pricing-price--original">
-                              {row.l}
-                            </span>
-                            <span className="pricing-price pricing-price--promo">
-                              {getDiscountedPrice(row.l, currentDiscount)}
-                            </span>
+                            <span className="pricing-price">{row.l}</span>
                           </td>
                         </tr>
                       ))}
@@ -929,7 +862,7 @@ export default function Tarieven() {
                 <div className="pricing-cards-mobile">
                   <h3 className="breed-pricing__title">
                     Vachttabel - Prijsindicatie per vachttype voor een volledige
-                    trimbeurt (korting is geldig tot januari 2027)
+                    trimbeurt
                   </h3>
                   {pricingRows.map((row) => (
                     <div key={row.coatType} className="pricing-card-mobile">
@@ -947,12 +880,7 @@ export default function Tarieven() {
                             {label}
                           </span>
                           <span>
-                            <span className="pricing-price pricing-price--original">
-                              {orig}
-                            </span>
-                            <span className="pricing-price pricing-price--promo">
-                              {getDiscountedPrice(orig, currentDiscount)}
-                            </span>
+                            <span className="pricing-price">{orig}</span>
                           </span>
                         </div>
                       ))}
@@ -1034,12 +962,7 @@ export default function Tarieven() {
                             </span>
                           </td>
                           <td>
-                            <span className="pricing-price pricing-price--original">
-                              {row.price}
-                            </span>
-                            <span className="pricing-price pricing-price--promo">
-                              {getDiscountedPrice(row.price, currentDiscount)}
-                            </span>
+                            <span className="pricing-price">{row.price}</span>
                           </td>
                         </tr>
                       ))}

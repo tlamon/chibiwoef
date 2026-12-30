@@ -1085,28 +1085,13 @@ h4 {
   font-style: italic;
   margin: 3rem 0 0;
 }
-.pricing-promo {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-top: 18px;
-}
-.pricing-promo__item {
+.label-blue {
   display: inline-block;
   width: fit-content;
   padding: 10px 14px;
   border-radius: var(--radius-sm);
   line-height: 1.5;
-}
-.pricing-promo__item--current {
-  background: #ffe6d6;
-  color: #a54d2f;
-}
-.pricing-promo__item--next {
-  background: #efe3f5;
-  color: #7a5288;
-}
-.label-blue {
+  margin: 18px 0 0;
   background: #e3f5ff;
   color: #2a7bbd;
 }
@@ -1355,17 +1340,6 @@ h4 {
 }
 .pricing-price {
   display: inline-block;
-}
-.pricing-price--original {
-  color: var(--extra-muted);
-  text-decoration: line-through;
-  text-decoration-thickness: 0.8px;
-  margin-right: 8px;
-  font-weight: 400;
-}
-.pricing-price--promo {
-  color: #a54d2f;
-  font-weight: 700;
 }
 .pricing-table tbody td:first-child {
   padding-left: 0;
