@@ -66,7 +66,7 @@ const treatments = [
   {
     name: "Puppy gewenning – Deel 2: Wasje & Drogen (+/- 60 min)",
     page: "/diensten/puppy-gewenning",
-    price: "€ 35 - € 60",
+    price: "€ 40 - € 65",
   },
   {
     name: "Puppy gewenning – Deel 3: Eerste trimbeurt",
@@ -192,7 +192,11 @@ const breedPriceRows = [
   },
   { breed: "Belgische Griffon", coat: "Ruwharig", price: "€ 80" },
   { breed: "Bichon frise", coat: "Krul/fleece", price: "€ 80" },
-  { breed: "Boemer", coat: "Langhaar/Bevedering", price: "€ 65" },
+  {
+    breed: "Boomer (kruising kleine rassen)",
+    coat: "Langhaar/Bevedering",
+    price: "€ 65",
+  },
   {
     breed: "Border collie",
     coat: "Dubbele vacht standaard",
