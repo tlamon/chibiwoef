@@ -509,6 +509,9 @@ h4 {
     gap: 8px;
     text-align: center;
   }
+  .footer__social--first {
+    margin-left: 0;
+  }
 }
 
 /* HERO */
@@ -2152,6 +2155,68 @@ breed-page__color--brown {
   }
 }
 
+/* MOBIELE STICKY ACTIEBALK */
+.mobile-sticky-actions {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-sticky-actions {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1100;
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    min-height: 68px;
+    padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+    border-top: 1px solid rgba(56, 87, 26, 0.14);
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 -8px 24px rgba(56, 87, 26, 0.12);
+    backdrop-filter: blur(10px);
+  }
+
+  .mobile-sticky-actions__booking,
+  .mobile-sticky-actions__link {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    color: var(--charcoal);
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .mobile-sticky-actions__booking {
+    flex-direction: row;
+    background: var(--teal);
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .mobile-sticky-actions__link {
+    border-left: 1px solid rgba(56, 87, 26, 0.09);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .mobile-sticky-actions__link img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+  }
+}
 .breed-pricing__empty {
   color: var(--muted);
   font-style: italic;

@@ -23,13 +23,16 @@ const EVENT_TYPES = [
   {
     id: "wassen-drogen",
     title: "Wash & Splash",
-    description: "Wassen, drogen, borstelen, nagels en oren verzorgen",
+    description:
+      "Een tussentijdse wasbeurt waarbij we de vacht wassen, drogen en uitborstelen maar niet knippen of scheren.",
     duration: "45 min - 60 min",
     slug: "wassen-en-drogen",
   },
   {
     id: "kambeurt-hond",
     title: "Kambeurt Hond",
+    description:
+      "Een tussentijdse kambeurt om de vacht luchtig, klitvrij en gezond te houden.",
     duration: "30 min - 45 min",
     slug: "kambeurt-hond",
   },
@@ -262,7 +265,11 @@ export default function Contact() {
 
             <div>
               {/* ── STAP 1: Custom Event Type Knoppen ── */}
-              <div className="event-selector" style={{ margin: "2rem 0" }}>
+              <div
+                id="behandeling"
+                className="event-selector"
+                style={{ margin: "2rem 0", scrollMarginTop: "24px" }}
+              >
                 <p style={{ fontWeight: "bold", marginBottom: "1rem" }}>
                   1. Kies een behandeling:
                 </p>
