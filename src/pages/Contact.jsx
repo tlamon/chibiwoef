@@ -114,7 +114,16 @@ export default function Contact() {
 
               <div className="contact__messaging">
                 <a
-                  href="https://wa.me/32496309459"
+                  href={`https://wa.me/32496309459?text=${encodeURIComponent(
+                    "Hey! Ik wil graag een afspraak aanvragen voor mijn hond/kat.\n\n" +
+                      "Ras: \n" +
+                      "Reu/teef: \n" +
+                      "Leeftijd: \n" +
+                      "Behandeling: \n" +
+                      "Extra info: \n" +
+                      "Gewenste datums/dagen: \n\n" +
+                      "Bedankt!",
+                  )}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="contact__messaging-img-btn"
