@@ -8,6 +8,7 @@ import FacebookImg from "../assets/facebook.svg";
 import BtnWhatsApp from "../assets/btn-whatsapp.png";
 import BtnMessenger from "../assets/btn-messenger.png";
 import BtnInstagram from "../assets/btn-instagram.png";
+import { getWhatsAppUrl } from "../utils/whatsapp";
 
 const CAL_USERNAME = "chibiwoef";
 
@@ -114,16 +115,7 @@ export default function Contact() {
 
               <div className="contact__messaging">
                 <a
-                  href={`https://wa.me/32496309459?text=${encodeURIComponent(
-                    "Hey! Ik wil graag een afspraak aanvragen voor mijn hond/kat.\n\n" +
-                      "Ras: \n" +
-                      "Reu/teef: \n" +
-                      "Leeftijd: \n" +
-                      "Behandeling: \n" +
-                      "Extra info: \n" +
-                      "Gewenste datums/dagen: \n\n" +
-                      "Bedankt!",
-                  )}`}
+                  href={getWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="contact__messaging-img-btn"
